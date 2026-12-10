@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we choose storage | Small Space, Sorted</title>
+<meta name="description" content="How our small-space storage guides are researched, compared, and kept honest.">
+<link rel="canonical" href="https://small-space-apartment-organization.vercel.app/methodology/">
+<meta property="og:title" content="How we choose storage | Small Space, Sorted">
+<meta property="og:description" content="How our small-space storage guides are researched, compared, and kept honest.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://small-space-apartment-organization.vercel.app/methodology/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2341684A'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="/"><img class="brand-logo" src="/logo.svg" width="46" height="46" alt="Small Space, Sorted logo"><span class="brand-text"><small>Independent storage guides</small>Small Space, <em>Sorted</em></span></a>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+<nav class="nav" id="site-nav"><a href="/">Home</a><a href="/#browse">Browse</a><a href="/methodology/">How we choose</a><a href="/about/">About</a></nav>
+</div></header>
+<div class="page"><div class="kicker">Our method</div>
+<h1>How we choose storage</h1>
+<p class="lead">How our small-space storage guides are researched, compared, and kept honest.</p>
+<ol class="principles">
+<li><h3>We start with measurements, not products.</h3><p>Small-space storage fails on dimensions, not on style. Guides are organized by the numbers that decide fit: under-bed clearance height (under 6 inches, 6 to 10, 10 and up), closet width and depth, and entryway footprint. Measure first, shop second.</p></li>
+<li><h3>We compare real products, side by side.</h3><p>Comparison guides cover real products with the same features checked for each &mdash; the dimensions that matter, how it installs, whether it is renter-friendly, and what owners report.</p></li>
+<li><h3>We verify prices or we don&rsquo;t print them.</h3><p>A price appears only when it was checked on the brand&rsquo;s or retailer&rsquo;s listing, with the check date. Otherwise we say &ldquo;check the current price.&rdquo;</p></li>
+<li><h3>We don&rsquo;t claim testing we didn&rsquo;t do.</h3><p>Where we haven&rsquo;t used a product ourselves, we say so and report what the manufacturer states and what owners report.</p></li>
+<li><h3>We never invent weight capacities or dimensions.</h3><p>A shelf&rsquo;s load rating and a bin&rsquo;s size come from the manufacturer&rsquo;s listing. If the listing doesn&rsquo;t state a number, the guide says so instead of guessing.</p></li>
+<li><h3>Renter-friendliness is a real criterion.</h3><p>For renters, a no-drill, no-damage install is not a nice extra &mdash; it is the difference between keeping a deposit and losing one. Guides say plainly whether a product needs screws, adhesive, or nothing at all.</p></li>
+<li><h3>Links go only to verified retailer and brand programs.</h3><p>We link to the brand&rsquo;s own store or a verified retailer program &mdash; never to marketplace listings.</p></li>
+</ol></div>
+<footer class="footer"><div class="wrap">
+<div><h3>Small Space, Sorted</h3><p>Practical guides to closet, under-bed, entryway and small-kitchen storage for studios and small apartments — organized by the measurements that decide what fits.</p><p style="margin-top:10px">Independent guide. Not affiliated with any storage brand or retailer. We may earn a commission from qualifying purchases made through links on this page — at no extra cost to you.</p></div>
+<div><h3>Browse</h3><ul><li><a href="/#browse">All topics</a></li><li><a href="/methodology/">How we choose storage</a></li><li><a href="/about/">About this site</a></li><li><a href="/credits/">Photo credits</a></li></ul></div>
+<div><h3>Measure first</h3><p>Every guide starts with the same advice: measure your space before you buy anything. A bin that is half an inch too tall for your under-bed clearance is a bin you return.</p></div>
+</div>
+<div class="fine">&copy; 2026 Small Space, Sorted. Independent guide &mdash; not affiliated with any storage brand or retailer.</div></footer>
+<script src="/search.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var btn=document.querySelector('.nav-toggle'), nav=document.getElementById('site-nav');
+  if(!btn||!nav) return;
+  function set(open){ nav.classList.toggle('open',open); btn.setAttribute('aria-expanded',open?'true':'false'); btn.setAttribute('aria-label',open?'Close menu':'Open menu'); }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); set(!nav.classList.contains('open')); });
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A') set(false); });
+  document.addEventListener('click',function(e){ if(nav.classList.contains('open') && !nav.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
+});
+</script>
+</body>
+</html>
